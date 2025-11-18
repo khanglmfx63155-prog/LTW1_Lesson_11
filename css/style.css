@@ -1,0 +1,35 @@
+.navigation {
+  height: 50px;
+  width: 100%;
+  background-color: rgb(255, 255, 255);
+}
+
+a {
+  text-align: center;
+  text-decoration: none;
+  font-family: "Nunito Sans Black", sans-serif;
+  font-size: 20px;
+}
+
+a:link {
+  color: #ca3704;
+}
+
+a:visited {
+  color: #ca3704;
+}
+
+a:hover {
+  color: #1b4f8b;
+  font-size: 21px;
+}
+
+a:active {
+  color: black;
+}
+
+.hero {
+  width: 100%;
+  height: auto;
+  display: block;
+}
